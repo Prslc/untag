@@ -1,0 +1,4 @@
+/build/
+*.o
+*.snap
+*.snap.tmp
